@@ -38,4 +38,10 @@ export default {
     updated: "2026-11-01",
     load: () => import("./20261101-weekly"),
   },
+  "20261220-weekly": {
+    title: "週記 (2026-12-14..2026-12-20)",
+    shared: "2026-12-20",
+    updated: "2026-12-20",
+    load: () => import("./20261220-weekly"),
+  },
 } as const satisfies { [slug: string]: Info };
