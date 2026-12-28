@@ -1,10 +1,10 @@
 import type { JSX } from "solid-js";
 
 export interface Info {
-  title: string,
-  shared: string,
-  updated: string,
-  load: () => Promise<{ default: () => JSX.Element }>,
+  title: string;
+  shared: string;
+  updated: string;
+  load: () => Promise<{ default: () => JSX.Element }>;
 }
 
 export default {
